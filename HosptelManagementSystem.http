@@ -1,0 +1,6 @@
+@HosptelManagementSystem_HostAddress = http://localhost:5189
+
+GET {{HosptelManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
